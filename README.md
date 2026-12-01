@@ -226,8 +226,9 @@ An interactive guitar & piano scale explorer that lives in one HTML file. Scales
 <h2>▓▒░ END OF TRANSMISSION</h2>
 
 ```bash
-$ echo "$MISSION"
-> To help people make better decisions with AI, and to help AI make better decisions with people.
+$ echo "$QUOTE"
+> Think like Neural Network
+> Take risks through forward propagation, learn from mistakes through backpropagation, and keep improving by adjusting your weights
 $ exit 0
 ```
 
